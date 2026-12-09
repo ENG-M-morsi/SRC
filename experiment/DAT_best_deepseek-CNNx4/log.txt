@@ -7799,3 +7799,1719 @@ Forward: 3.62s
 Saving...
 Total: 11.03s
 
+[Epoch 333]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	9.4+7.8s
+[1600/8000]	[L2: 0.0029]	9.4+7.9s
+[2400/8000]	[L2: 0.0030]	9.4+7.9s
+[3200/8000]	[L2: 0.0029]	9.2+7.8s
+[4000/8000]	[L2: 0.0029]	9.5+7.8s
+[4800/8000]	[L2: 0.0029]	9.5+7.9s
+[5600/8000]	[L2: 0.0029]	9.7+8.0s
+[6400/8000]	[L2: 0.0029]	9.4+8.0s
+[7200/8000]	[L2: 0.0029]	9.4+8.0s
+[8000/8000]	[L2: 0.0028]	9.2+7.9s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 333: Average PSNR: 30.450 dB  (Best: 30.450 @epoch 333)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.13s
+
+Saving...
+Total: 10.94s
+
+[Epoch 334]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	9.3+8.0s
+[1600/8000]	[L2: 0.0028]	9.4+7.9s
+[2400/8000]	[L2: 0.0029]	9.3+7.9s
+[3200/8000]	[L2: 0.0028]	9.3+7.9s
+[4000/8000]	[L2: 0.0028]	9.3+7.9s
+[4800/8000]	[L2: 0.0028]	9.3+7.9s
+[5600/8000]	[L2: 0.0029]	9.3+7.9s
+[6400/8000]	[L2: 0.0028]	9.3+7.8s
+[7200/8000]	[L2: 0.0028]	9.2+7.9s
+[8000/8000]	[L2: 0.0029]	9.2+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 334: Average PSNR: 30.448 dB  (Best: 30.450 @epoch 333)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.23s
+
+Saving...
+Total: 10.78s
+
+[Epoch 335]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	9.1+8.0s
+[1600/8000]	[L2: 0.0029]	9.2+7.9s
+[2400/8000]	[L2: 0.0028]	9.2+7.8s
+[3200/8000]	[L2: 0.0029]	9.2+7.8s
+[4000/8000]	[L2: 0.0028]	9.3+7.8s
+[4800/8000]	[L2: 0.0028]	9.3+7.8s
+[5600/8000]	[L2: 0.0028]	9.2+7.8s
+[6400/8000]	[L2: 0.0028]	9.4+7.8s
+[7200/8000]	[L2: 0.0028]	9.4+7.9s
+[8000/8000]	[L2: 0.0028]	9.4+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 335: Average PSNR: 30.448 dB  (Best: 30.450 @epoch 333)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.96s
+
+Saving...
+Total: 10.50s
+
+[Epoch 336]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	9.1+7.8s
+[1600/8000]	[L2: 0.0029]	9.3+7.9s
+[2400/8000]	[L2: 0.0028]	9.3+7.9s
+[3200/8000]	[L2: 0.0029]	9.2+7.9s
+[4000/8000]	[L2: 0.0029]	9.2+7.8s
+[4800/8000]	[L2: 0.0029]	9.2+7.9s
+[5600/8000]	[L2: 0.0029]	9.2+7.9s
+[6400/8000]	[L2: 0.0029]	9.1+8.0s
+[7200/8000]	[L2: 0.0029]	9.3+7.8s
+[8000/8000]	[L2: 0.0029]	9.3+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 336: Average PSNR: 30.448 dB  (Best: 30.450 @epoch 333)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.29s
+
+Saving...
+Total: 10.89s
+
+[Epoch 337]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	9.3+7.8s
+[1600/8000]	[L2: 0.0028]	9.2+7.8s
+[2400/8000]	[L2: 0.0029]	7.7+6.7s
+[3200/8000]	[L2: 0.0029]	4.9+3.4s
+[4000/8000]	[L2: 0.0028]	4.9+3.4s
+[4800/8000]	[L2: 0.0028]	4.9+3.3s
+[5600/8000]	[L2: 0.0028]	4.9+3.3s
+[6400/8000]	[L2: 0.0029]	4.9+3.3s
+[7200/8000]	[L2: 0.0029]	5.0+3.3s
+[8000/8000]	[L2: 0.0029]	6.0+4.1s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 337: Average PSNR: 30.439 dB  (Best: 30.450 @epoch 333)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.10s
+
+Saving...
+Total: 10.63s
+
+[Epoch 338]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0031]	9.3+7.7s
+[1600/8000]	[L2: 0.0029]	9.2+7.8s
+[2400/8000]	[L2: 0.0029]	9.2+7.8s
+[3200/8000]	[L2: 0.0029]	6.1+4.6s
+[4000/8000]	[L2: 0.0029]	9.2+7.7s
+[4800/8000]	[L2: 0.0029]	9.2+7.8s
+[5600/8000]	[L2: 0.0029]	9.2+7.7s
+[6400/8000]	[L2: 0.0029]	9.3+7.8s
+[7200/8000]	[L2: 0.0030]	9.0+7.8s
+[8000/8000]	[L2: 0.0030]	9.3+7.7s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 338: Average PSNR: 30.451 dB  (Best: 30.451 @epoch 338)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.32s
+
+Saving...
+Total: 10.81s
+
+[Epoch 339]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	9.2+7.8s
+[1600/8000]	[L2: 0.0029]	9.1+7.9s
+[2400/8000]	[L2: 0.0029]	9.3+7.8s
+[3200/8000]	[L2: 0.0028]	9.2+7.8s
+[4000/8000]	[L2: 0.0029]	9.3+7.8s
+[4800/8000]	[L2: 0.0028]	9.1+7.7s
+[5600/8000]	[L2: 0.0028]	9.2+7.7s
+[6400/8000]	[L2: 0.0028]	9.2+7.8s
+[7200/8000]	[L2: 0.0028]	9.2+7.8s
+[8000/8000]	[L2: 0.0028]	9.1+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 339: Average PSNR: 30.452 dB  (Best: 30.452 @epoch 339)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.10s
+
+Saving...
+Total: 10.74s
+
+[Epoch 340]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0031]	9.2+7.8s
+[1600/8000]	[L2: 0.0029]	9.3+7.7s
+[2400/8000]	[L2: 0.0029]	9.3+7.8s
+[3200/8000]	[L2: 0.0028]	9.1+7.7s
+[4000/8000]	[L2: 0.0029]	9.2+7.8s
+[4800/8000]	[L2: 0.0029]	9.2+7.8s
+[5600/8000]	[L2: 0.0029]	9.2+7.8s
+[6400/8000]	[L2: 0.0029]	9.2+7.8s
+[7200/8000]	[L2: 0.0029]	9.3+7.8s
+[8000/8000]	[L2: 0.0029]	9.3+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 340: Average PSNR: 30.450 dB  (Best: 30.452 @epoch 339)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.31s
+
+Saving...
+Total: 11.75s
+
+[Epoch 341]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0032]	9.3+7.7s
+[1600/8000]	[L2: 0.0031]	9.2+7.8s
+[2400/8000]	[L2: 0.0030]	9.3+7.7s
+[3200/8000]	[L2: 0.0029]	9.2+7.8s
+[4000/8000]	[L2: 0.0028]	9.2+7.8s
+[4800/8000]	[L2: 0.0028]	9.1+7.7s
+[5600/8000]	[L2: 0.0028]	9.2+7.8s
+[6400/8000]	[L2: 0.0028]	9.2+7.8s
+[7200/8000]	[L2: 0.0029]	9.3+7.8s
+[8000/8000]	[L2: 0.0029]	9.2+7.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 341: Average PSNR: 30.454 dB  (Best: 30.454 @epoch 341)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.33s
+
+Saving...
+Total: 10.24s
+
+[Epoch 342]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	9.3+8.0s
+[1600/8000]	[L2: 0.0031]	9.2+7.8s
+[2400/8000]	[L2: 0.0031]	9.2+7.8s
+[3200/8000]	[L2: 0.0030]	9.2+7.8s
+[4000/8000]	[L2: 0.0029]	9.3+7.8s
+[4800/8000]	[L2: 0.0030]	9.2+7.8s
+[5600/8000]	[L2: 0.0030]	9.3+7.8s
+[6400/8000]	[L2: 0.0029]	9.0+7.9s
+[7200/8000]	[L2: 0.0029]	9.3+7.8s
+[8000/8000]	[L2: 0.0029]	9.2+7.9s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 342: Average PSNR: 30.443 dB  (Best: 30.454 @epoch 341)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.15s
+
+Saving...
+Total: 10.71s
+
+[Epoch 343]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	9.1+7.7s
+[1600/8000]	[L2: 0.0027]	9.3+7.7s
+[2400/8000]	[L2: 0.0029]	9.2+7.9s
+[3200/8000]	[L2: 0.0028]	9.2+7.8s
+[4000/8000]	[L2: 0.0028]	9.2+7.8s
+[4800/8000]	[L2: 0.0029]	9.3+7.7s
+[5600/8000]	[L2: 0.0029]	9.2+7.8s
+[6400/8000]	[L2: 0.0029]	9.2+7.8s
+[7200/8000]	[L2: 0.0029]	9.2+7.8s
+[8000/8000]	[L2: 0.0029]	9.2+7.7s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 343: Average PSNR: 30.454 dB  (Best: 30.454 @epoch 341)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.03s
+
+Saving...
+Total: 10.57s
+
+[Epoch 344]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0026]	9.2+7.7s
+[1600/8000]	[L2: 0.0027]	9.2+7.8s
+[2400/8000]	[L2: 0.0028]	8.8+7.7s
+[3200/8000]	[L2: 0.0028]	6.0+4.5s
+[4000/8000]	[L2: 0.0028]	4.9+3.4s
+[4800/8000]	[L2: 0.0028]	4.9+3.3s
+[5600/8000]	[L2: 0.0028]	4.9+3.4s
+[6400/8000]	[L2: 0.0028]	4.8+3.1s
+[7200/8000]	[L2: 0.0028]	4.8+3.1s
+[8000/8000]	[L2: 0.0028]	4.8+3.2s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 344: Average PSNR: 30.459 dB  (Best: 30.459 @epoch 344)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 1.97s
+
+Saving...
+Total: 9.34s
+
+[Epoch 345]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	5.1+3.1s
+[1600/8000]	[L2: 0.0028]	4.8+3.1s
+[2400/8000]	[L2: 0.0029]	4.7+3.1s
+[3200/8000]	[L2: 0.0029]	4.8+3.1s
+[4000/8000]	[L2: 0.0029]	4.7+3.1s
+[4800/8000]	[L2: 0.0029]	4.7+3.1s
+[5600/8000]	[L2: 0.0030]	4.8+3.1s
+[6400/8000]	[L2: 0.0029]	4.8+3.1s
+[7200/8000]	[L2: 0.0029]	4.8+3.1s
+[8000/8000]	[L2: 0.0029]	4.9+3.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 345: Average PSNR: 30.457 dB  (Best: 30.459 @epoch 344)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.00s
+
+Saving...
+Total: 10.48s
+
+[Epoch 346]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.7+7.4s
+[1600/8000]	[L2: 0.0029]	8.6+7.6s
+[2400/8000]	[L2: 0.0029]	8.5+7.5s
+[3200/8000]	[L2: 0.0029]	8.6+7.5s
+[4000/8000]	[L2: 0.0029]	8.6+7.4s
+[4800/8000]	[L2: 0.0028]	8.5+7.6s
+[5600/8000]	[L2: 0.0028]	8.6+7.4s
+[6400/8000]	[L2: 0.0029]	8.6+7.5s
+[7200/8000]	[L2: 0.0028]	8.5+7.5s
+[8000/8000]	[L2: 0.0029]	8.5+7.7s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 346: Average PSNR: 30.461 dB  (Best: 30.461 @epoch 346)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.04s
+
+Saving...
+Total: 10.62s
+
+[Epoch 347]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.5+7.5s
+[1600/8000]	[L2: 0.0028]	8.5+7.7s
+[2400/8000]	[L2: 0.0028]	8.6+7.6s
+[3200/8000]	[L2: 0.0028]	8.6+7.5s
+[4000/8000]	[L2: 0.0028]	8.6+7.6s
+[4800/8000]	[L2: 0.0028]	6.9+5.6s
+[5600/8000]	[L2: 0.0028]	4.9+3.4s
+[6400/8000]	[L2: 0.0029]	7.0+5.5s
+[7200/8000]	[L2: 0.0028]	8.5+7.5s
+[8000/8000]	[L2: 0.0028]	8.6+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 347: Average PSNR: 30.459 dB  (Best: 30.461 @epoch 346)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.13s
+
+Saving...
+Total: 10.57s
+
+[Epoch 348]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.6+7.5s
+[1600/8000]	[L2: 0.0028]	8.6+7.5s
+[2400/8000]	[L2: 0.0029]	8.6+7.5s
+[3200/8000]	[L2: 0.0029]	8.5+7.5s
+[4000/8000]	[L2: 0.0029]	8.6+7.5s
+[4800/8000]	[L2: 0.0029]	8.6+7.6s
+[5600/8000]	[L2: 0.0028]	8.5+7.5s
+[6400/8000]	[L2: 0.0029]	8.6+7.6s
+[7200/8000]	[L2: 0.0029]	8.5+7.6s
+[8000/8000]	[L2: 0.0029]	8.4+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 348: Average PSNR: 30.462 dB  (Best: 30.462 @epoch 348)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.92s
+
+Saving...
+Total: 10.73s
+
+[Epoch 349]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.6+7.6s
+[1600/8000]	[L2: 0.0028]	8.5+7.6s
+[2400/8000]	[L2: 0.0028]	8.6+7.6s
+[3200/8000]	[L2: 0.0028]	8.7+7.5s
+[4000/8000]	[L2: 0.0028]	8.5+7.7s
+[4800/8000]	[L2: 0.0029]	8.6+7.5s
+[5600/8000]	[L2: 0.0029]	8.5+7.7s
+[6400/8000]	[L2: 0.0029]	8.6+7.5s
+[7200/8000]	[L2: 0.0029]	7.5+6.2s
+[8000/8000]	[L2: 0.0029]	4.9+3.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 349: Average PSNR: 30.463 dB  (Best: 30.463 @epoch 349)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.15s
+
+Saving...
+Total: 10.62s
+
+[Epoch 350]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.5+7.3s
+[1600/8000]	[L2: 0.0029]	8.6+7.4s
+[2400/8000]	[L2: 0.0029]	8.5+7.5s
+[3200/8000]	[L2: 0.0029]	8.5+7.4s
+[4000/8000]	[L2: 0.0029]	8.7+7.5s
+[4800/8000]	[L2: 0.0029]	8.6+7.5s
+[5600/8000]	[L2: 0.0029]	8.5+7.4s
+[6400/8000]	[L2: 0.0029]	8.6+7.5s
+[7200/8000]	[L2: 0.0029]	8.6+7.5s
+[8000/8000]	[L2: 0.0029]	8.5+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 350: Average PSNR: 30.461 dB  (Best: 30.463 @epoch 349)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.00s
+
+Saving...
+Total: 10.94s
+
+[Epoch 351]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.5+7.6s
+[1600/8000]	[L2: 0.0028]	8.6+7.6s
+[2400/8000]	[L2: 0.0028]	8.5+7.6s
+[3200/8000]	[L2: 0.0028]	8.5+7.5s
+[4000/8000]	[L2: 0.0028]	8.5+7.6s
+[4800/8000]	[L2: 0.0028]	8.6+7.4s
+[5600/8000]	[L2: 0.0028]	8.5+7.5s
+[6400/8000]	[L2: 0.0028]	8.6+7.5s
+[7200/8000]	[L2: 0.0028]	8.6+7.5s
+[8000/8000]	[L2: 0.0028]	8.6+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 351: Average PSNR: 30.459 dB  (Best: 30.463 @epoch 349)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.87s
+
+Saving...
+Total: 10.44s
+
+[Epoch 352]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.6+7.5s
+[1600/8000]	[L2: 0.0029]	8.5+7.7s
+[2400/8000]	[L2: 0.0028]	7.4+6.1s
+[3200/8000]	[L2: 0.0029]	5.0+3.3s
+[4000/8000]	[L2: 0.0029]	6.7+5.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.2s
+[5600/8000]	[L2: 0.0028]	8.9+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.2s
+[7200/8000]	[L2: 0.0029]	8.9+8.4s
+[8000/8000]	[L2: 0.0028]	9.0+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 352: Average PSNR: 30.460 dB  (Best: 30.463 @epoch 349)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.10s
+
+Saving...
+Total: 10.63s
+
+[Epoch 353]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.1s
+[1600/8000]	[L2: 0.0029]	8.9+8.4s
+[2400/8000]	[L2: 0.0028]	8.9+8.3s
+[3200/8000]	[L2: 0.0028]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.2s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	8.8+8.4s
+[6400/8000]	[L2: 0.0028]	9.0+8.3s
+[7200/8000]	[L2: 0.0028]	8.9+8.3s
+[8000/8000]	[L2: 0.0028]	7.3+6.2s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 353: Average PSNR: 30.465 dB  (Best: 30.465 @epoch 353)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.21s
+
+Saving...
+Total: 9.82s
+
+[Epoch 354]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	7.9+6.4s
+[1600/8000]	[L2: 0.0029]	8.7+8.2s
+[2400/8000]	[L2: 0.0030]	8.9+8.4s
+[3200/8000]	[L2: 0.0030]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	9.1+8.4s
+[4800/8000]	[L2: 0.0030]	8.8+8.2s
+[5600/8000]	[L2: 0.0029]	9.0+8.3s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 354: Average PSNR: 30.466 dB  (Best: 30.466 @epoch 354)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.03s
+
+Saving...
+Total: 10.93s
+
+[Epoch 355]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	9.0+8.4s
+[1600/8000]	[L2: 0.0029]	8.9+8.4s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0029]	8.9+8.5s
+[4000/8000]	[L2: 0.0029]	8.9+8.4s
+[4800/8000]	[L2: 0.0029]	9.0+8.3s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.2s
+[7200/8000]	[L2: 0.0028]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	8.9+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 355: Average PSNR: 30.464 dB  (Best: 30.466 @epoch 354)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.19s
+
+Saving...
+Total: 10.81s
+
+[Epoch 356]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.4s
+[1600/8000]	[L2: 0.0029]	9.0+8.4s
+[2400/8000]	[L2: 0.0029]	8.9+8.4s
+[3200/8000]	[L2: 0.0030]	9.1+8.4s
+[4000/8000]	[L2: 0.0030]	9.1+8.3s
+[4800/8000]	[L2: 0.0029]	8.9+8.3s
+[5600/8000]	[L2: 0.0029]	8.9+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.5s
+[7200/8000]	[L2: 0.0029]	8.9+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 356: Average PSNR: 30.461 dB  (Best: 30.466 @epoch 354)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.18s
+
+Saving...
+Total: 10.83s
+
+[Epoch 357]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	9.0+8.4s
+[1600/8000]	[L2: 0.0027]	8.9+8.4s
+[2400/8000]	[L2: 0.0028]	9.0+8.5s
+[3200/8000]	[L2: 0.0028]	8.8+8.5s
+[4000/8000]	[L2: 0.0028]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.8+8.5s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	8.1+7.3s
+[7200/8000]	[L2: 0.0029]	5.0+3.3s
+[8000/8000]	[L2: 0.0029]	6.2+4.7s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 357: Average PSNR: 30.453 dB  (Best: 30.466 @epoch 354)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.55s
+
+Saving...
+Total: 10.41s
+
+[Epoch 358]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.7+8.2s
+[1600/8000]	[L2: 0.0030]	8.8+8.3s
+[2400/8000]	[L2: 0.0030]	9.0+8.2s
+[3200/8000]	[L2: 0.0030]	9.0+8.4s
+[4000/8000]	[L2: 0.0030]	8.9+8.3s
+[4800/8000]	[L2: 0.0029]	8.9+8.3s
+[5600/8000]	[L2: 0.0029]	8.9+8.3s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	8.9+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 358: Average PSNR: 30.466 dB  (Best: 30.466 @epoch 354)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.51s
+
+Saving...
+Total: 10.16s
+
+[Epoch 359]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.9+8.3s
+[1600/8000]	[L2: 0.0029]	8.9+8.3s
+[2400/8000]	[L2: 0.0028]	9.0+8.3s
+[3200/8000]	[L2: 0.0028]	8.9+8.4s
+[4000/8000]	[L2: 0.0028]	9.0+8.4s
+[4800/8000]	[L2: 0.0028]	9.0+8.3s
+[5600/8000]	[L2: 0.0028]	9.0+8.4s
+[6400/8000]	[L2: 0.0028]	8.9+8.4s
+[7200/8000]	[L2: 0.0028]	9.0+8.3s
+[8000/8000]	[L2: 0.0028]	9.1+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 359: Average PSNR: 30.469 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.43s
+
+Saving...
+Total: 10.95s
+
+[Epoch 360]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.4s
+[1600/8000]	[L2: 0.0028]	6.7+5.4s
+[2400/8000]	[L2: 0.0028]	4.9+3.3s
+[3200/8000]	[L2: 0.0029]	7.4+6.5s
+[4000/8000]	[L2: 0.0029]	8.9+8.1s
+[4800/8000]	[L2: 0.0029]	9.0+8.2s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	8.8+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 360: Average PSNR: 30.468 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.11s
+
+Saving...
+Total: 10.60s
+
+[Epoch 361]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	9.0+8.4s
+[1600/8000]	[L2: 0.0028]	9.0+8.3s
+[2400/8000]	[L2: 0.0028]	9.0+8.4s
+[3200/8000]	[L2: 0.0028]	8.9+8.4s
+[4000/8000]	[L2: 0.0028]	8.9+8.4s
+[4800/8000]	[L2: 0.0028]	8.8+8.5s
+[5600/8000]	[L2: 0.0028]	8.9+8.4s
+[6400/8000]	[L2: 0.0028]	8.1+7.7s
+[7200/8000]	[L2: 0.0028]	4.9+3.3s
+[8000/8000]	[L2: 0.0028]	5.9+4.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 361: Average PSNR: 30.459 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.73s
+
+Saving...
+Total: 10.27s
+
+[Epoch 362]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.9+8.2s
+[1600/8000]	[L2: 0.0028]	8.8+8.3s
+[2400/8000]	[L2: 0.0028]	8.8+8.2s
+[3200/8000]	[L2: 0.0028]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.3s
+[5600/8000]	[L2: 0.0029]	8.8+8.3s
+[6400/8000]	[L2: 0.0028]	8.9+8.3s
+[7200/8000]	[L2: 0.0029]	8.9+8.3s
+[8000/8000]	[L2: 0.0028]	8.9+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 362: Average PSNR: 30.468 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.30s
+
+Saving...
+Total: 11.25s
+
+[Epoch 363]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.3s
+[1600/8000]	[L2: 0.0030]	8.9+8.5s
+[2400/8000]	[L2: 0.0031]	8.9+8.4s
+[3200/8000]	[L2: 0.0030]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	9.0+8.4s
+[5600/8000]	[L2: 0.0029]	9.0+8.2s
+[6400/8000]	[L2: 0.0029]	8.8+8.4s
+[7200/8000]	[L2: 0.0029]	9.0+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.2s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 363: Average PSNR: 30.460 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.54s
+
+Saving...
+Total: 11.10s
+
+[Epoch 364]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0031]	8.9+8.4s
+[1600/8000]	[L2: 0.0030]	8.9+8.4s
+[2400/8000]	[L2: 0.0029]	8.9+8.5s
+[3200/8000]	[L2: 0.0030]	8.9+8.4s
+[4000/8000]	[L2: 0.0030]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.8+8.5s
+[5600/8000]	[L2: 0.0030]	8.9+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	8.9+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 364: Average PSNR: 30.466 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.00s
+
+Saving...
+Total: 10.46s
+
+[Epoch 365]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	5.1+3.5s
+[1600/8000]	[L2: 0.0028]	7.6+6.5s
+[2400/8000]	[L2: 0.0028]	8.9+8.4s
+[3200/8000]	[L2: 0.0029]	9.0+8.1s
+[4000/8000]	[L2: 0.0029]	8.9+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	9.0+8.4s
+[6400/8000]	[L2: 0.0028]	8.9+8.4s
+[7200/8000]	[L2: 0.0029]	9.0+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 365: Average PSNR: 30.467 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.23s
+
+Saving...
+Total: 10.78s
+
+[Epoch 366]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	9.0+8.4s
+[1600/8000]	[L2: 0.0028]	8.9+8.4s
+[2400/8000]	[L2: 0.0028]	9.0+8.3s
+[3200/8000]	[L2: 0.0028]	9.0+8.2s
+[4000/8000]	[L2: 0.0028]	9.1+8.4s
+[4800/8000]	[L2: 0.0028]	9.0+8.3s
+[5600/8000]	[L2: 0.0028]	6.6+5.6s
+[6400/8000]	[L2: 0.0028]	4.9+3.4s
+[7200/8000]	[L2: 0.0029]	7.4+6.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 366: Average PSNR: 30.469 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.03s
+
+Saving...
+Total: 10.69s
+
+[Epoch 367]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.9+8.3s
+[1600/8000]	[L2: 0.0028]	8.9+8.2s
+[2400/8000]	[L2: 0.0028]	8.9+8.3s
+[3200/8000]	[L2: 0.0028]	8.9+8.3s
+[4000/8000]	[L2: 0.0029]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.3s
+[7200/8000]	[L2: 0.0029]	8.9+8.2s
+[8000/8000]	[L2: 0.0029]	8.9+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 367: Average PSNR: 30.467 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.75s
+
+Saving...
+Total: 10.72s
+
+[Epoch 368]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	9.1+8.3s
+[1600/8000]	[L2: 0.0030]	9.0+8.3s
+[2400/8000]	[L2: 0.0029]	8.9+8.4s
+[3200/8000]	[L2: 0.0029]	9.1+8.2s
+[4000/8000]	[L2: 0.0029]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	9.0+8.3s
+[6400/8000]	[L2: 0.0029]	9.0+8.4s
+[7200/8000]	[L2: 0.0029]	8.9+8.2s
+[8000/8000]	[L2: 0.0028]	8.9+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 368: Average PSNR: 30.464 dB  (Best: 30.469 @epoch 359)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.46s
+
+Saving...
+Total: 10.27s
+
+[Epoch 369]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0024]	9.0+8.3s
+[1600/8000]	[L2: 0.0027]	8.9+8.3s
+[2400/8000]	[L2: 0.0028]	8.9+8.5s
+[3200/8000]	[L2: 0.0027]	9.0+8.3s
+[4000/8000]	[L2: 0.0027]	8.9+8.4s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	9.0+8.3s
+[6400/8000]	[L2: 0.0028]	9.0+8.4s
+[7200/8000]	[L2: 0.0028]	8.9+8.4s
+[8000/8000]	[L2: 0.0029]	8.9+8.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 369: Average PSNR: 30.479 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.22s
+
+Saving...
+Total: 10.80s
+
+[Epoch 370]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	4.9+3.4s
+[1600/8000]	[L2: 0.0028]	5.9+4.4s
+[2400/8000]	[L2: 0.0028]	9.0+8.2s
+[3200/8000]	[L2: 0.0028]	8.8+8.2s
+[4000/8000]	[L2: 0.0028]	8.9+8.4s
+[4800/8000]	[L2: 0.0028]	8.9+8.3s
+[5600/8000]	[L2: 0.0028]	8.8+8.1s
+[6400/8000]	[L2: 0.0028]	8.9+8.2s
+[7200/8000]	[L2: 0.0029]	8.9+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 370: Average PSNR: 30.467 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.06s
+
+Saving...
+Total: 10.55s
+
+[Epoch 371]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.9+8.3s
+[1600/8000]	[L2: 0.0028]	8.8+8.4s
+[2400/8000]	[L2: 0.0028]	9.0+8.3s
+[3200/8000]	[L2: 0.0028]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	8.8+8.3s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.4s
+[7200/8000]	[L2: 0.0029]	8.8+8.4s
+[8000/8000]	[L2: 0.0029]	6.8+5.9s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 371: Average PSNR: 30.471 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.30s
+
+Saving...
+Total: 9.68s
+
+[Epoch 372]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	5.4+3.4s
+[1600/8000]	[L2: 0.0028]	5.0+3.3s
+[2400/8000]	[L2: 0.0027]	5.0+3.3s
+[3200/8000]	[L2: 0.0027]	4.8+3.2s
+[4000/8000]	[L2: 0.0028]	8.0+6.8s
+[4800/8000]	[L2: 0.0028]	8.5+7.5s
+[5600/8000]	[L2: 0.0028]	8.7+7.4s
+[6400/8000]	[L2: 0.0028]	8.5+7.6s
+[7200/8000]	[L2: 0.0028]	8.6+7.5s
+[8000/8000]	[L2: 0.0029]	8.7+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 372: Average PSNR: 30.470 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.14s
+
+Saving...
+Total: 10.70s
+
+[Epoch 373]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.6+7.4s
+[1600/8000]	[L2: 0.0029]	8.6+7.4s
+[2400/8000]	[L2: 0.0028]	8.7+7.5s
+[3200/8000]	[L2: 0.0029]	8.5+7.7s
+[4000/8000]	[L2: 0.0029]	8.6+7.5s
+[4800/8000]	[L2: 0.0029]	8.8+7.4s
+[5600/8000]	[L2: 0.0029]	8.6+7.5s
+[6400/8000]	[L2: 0.0029]	8.6+7.5s
+[7200/8000]	[L2: 0.0029]	8.5+7.7s
+[8000/8000]	[L2: 0.0029]	8.0+6.8s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 373: Average PSNR: 30.462 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.10s
+
+Saving...
+Total: 9.51s
+
+[Epoch 374]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0031]	5.5+3.5s
+[1600/8000]	[L2: 0.0028]	8.5+7.5s
+[2400/8000]	[L2: 0.0029]	8.6+7.6s
+[3200/8000]	[L2: 0.0029]	8.6+7.4s
+[4000/8000]	[L2: 0.0028]	8.5+7.4s
+[4800/8000]	[L2: 0.0029]	8.6+7.5s
+[5600/8000]	[L2: 0.0029]	8.8+7.5s
+[6400/8000]	[L2: 0.0029]	8.7+7.5s
+[7200/8000]	[L2: 0.0029]	8.6+7.6s
+[8000/8000]	[L2: 0.0029]	8.7+7.6s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 374: Average PSNR: 30.462 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.69s
+
+Saving...
+Total: 11.13s
+
+[Epoch 375]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	8.6+7.6s
+[1600/8000]	[L2: 0.0028]	8.6+7.5s
+[2400/8000]	[L2: 0.0027]	8.7+7.6s
+[3200/8000]	[L2: 0.0028]	8.6+7.6s
+[4000/8000]	[L2: 0.0028]	8.8+7.4s
+[4800/8000]	[L2: 0.0028]	8.7+7.5s
+[5600/8000]	[L2: 0.0028]	8.7+7.5s
+[6400/8000]	[L2: 0.0028]	8.6+7.7s
+[7200/8000]	[L2: 0.0028]	8.7+7.5s
+[8000/8000]	[L2: 0.0028]	8.7+7.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 375: Average PSNR: 30.461 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.02s
+
+Saving...
+Total: 10.75s
+
+[Epoch 376]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.6+7.6s
+[1600/8000]	[L2: 0.0029]	8.7+7.4s
+[2400/8000]	[L2: 0.0029]	8.6+7.6s
+[3200/8000]	[L2: 0.0029]	8.6+7.5s
+[4000/8000]	[L2: 0.0029]	8.6+7.6s
+[4800/8000]	[L2: 0.0029]	8.7+7.5s
+[5600/8000]	[L2: 0.0029]	8.8+7.1s
+[6400/8000]	[L2: 0.0029]	5.2+3.6s
+[7200/8000]	[L2: 0.0029]	4.9+3.3s
+[8000/8000]	[L2: 0.0029]	7.7+6.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 376: Average PSNR: 30.477 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.09s
+
+Saving...
+Total: 10.80s
+
+[Epoch 377]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	8.6+7.6s
+[1600/8000]	[L2: 0.0028]	8.7+7.4s
+[2400/8000]	[L2: 0.0027]	8.6+7.5s
+[3200/8000]	[L2: 0.0027]	8.6+7.4s
+[4000/8000]	[L2: 0.0027]	8.3+7.7s
+[4800/8000]	[L2: 0.0028]	8.7+7.5s
+[5600/8000]	[L2: 0.0028]	8.7+7.4s
+[6400/8000]	[L2: 0.0028]	8.5+7.6s
+[7200/8000]	[L2: 0.0028]	8.5+7.6s
+[8000/8000]	[L2: 0.0028]	8.8+7.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 377: Average PSNR: 30.478 dB  (Best: 30.479 @epoch 369)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.75s
+
+Saving...
+Total: 10.76s
+
+[Epoch 378]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.5+7.7s
+[1600/8000]	[L2: 0.0029]	8.7+7.5s
+[2400/8000]	[L2: 0.0029]	8.6+7.4s
+[3200/8000]	[L2: 0.0029]	5.2+3.6s
+[4000/8000]	[L2: 0.0029]	5.0+3.5s
+[4800/8000]	[L2: 0.0029]	8.0+7.1s
+[5600/8000]	[L2: 0.0029]	8.9+8.4s
+[6400/8000]	[L2: 0.0029]	8.8+8.4s
+[7200/8000]	[L2: 0.0029]	8.7+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 378: Average PSNR: 30.482 dB  (Best: 30.482 @epoch 378)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.16s
+
+Saving...
+Total: 11.09s
+
+[Epoch 379]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	8.8+8.3s
+[1600/8000]	[L2: 0.0029]	9.0+8.3s
+[2400/8000]	[L2: 0.0028]	9.0+8.4s
+[3200/8000]	[L2: 0.0029]	9.0+8.2s
+[4000/8000]	[L2: 0.0028]	9.0+8.3s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	9.0+8.2s
+[6400/8000]	[L2: 0.0028]	9.1+8.2s
+[7200/8000]	[L2: 0.0028]	9.1+8.3s
+[8000/8000]	[L2: 0.0029]	9.1+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 379: Average PSNR: 30.480 dB  (Best: 30.482 @epoch 378)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.63s
+
+Saving...
+Total: 10.46s
+
+[Epoch 380]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	8.9+8.3s
+[1600/8000]	[L2: 0.0028]	9.0+8.3s
+[2400/8000]	[L2: 0.0028]	8.9+8.3s
+[3200/8000]	[L2: 0.0027]	9.0+8.3s
+[4000/8000]	[L2: 0.0028]	8.8+8.3s
+[4800/8000]	[L2: 0.0028]	8.9+8.2s
+[5600/8000]	[L2: 0.0028]	8.9+8.1s
+[6400/8000]	[L2: 0.0028]	9.0+8.3s
+[7200/8000]	[L2: 0.0028]	8.8+8.3s
+[8000/8000]	[L2: 0.0028]	8.8+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 380: Average PSNR: 30.478 dB  (Best: 30.482 @epoch 378)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.98s
+
+Saving...
+Total: 10.42s
+
+[Epoch 381]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.2s
+[1600/8000]	[L2: 0.0028]	8.8+8.3s
+[2400/8000]	[L2: 0.0028]	8.9+8.4s
+[3200/8000]	[L2: 0.0028]	8.8+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.2s
+[4800/8000]	[L2: 0.0029]	9.0+8.3s
+[5600/8000]	[L2: 0.0029]	8.8+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.3s
+[7200/8000]	[L2: 0.0029]	8.9+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 381: Average PSNR: 30.479 dB  (Best: 30.482 @epoch 378)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.60s
+
+Saving...
+Total: 10.23s
+
+[Epoch 382]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.3s
+[1600/8000]	[L2: 0.0029]	8.9+8.3s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0030]	8.9+8.5s
+[4000/8000]	[L2: 0.0029]	8.9+8.3s
+[4800/8000]	[L2: 0.0029]	9.0+8.4s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.2s
+[7200/8000]	[L2: 0.0029]	9.0+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 382: Average PSNR: 30.486 dB  (Best: 30.486 @epoch 382)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.64s
+
+Saving...
+Total: 11.14s
+
+[Epoch 383]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0029]	8.9+8.4s
+[1600/8000]	[L2: 0.0030]	8.8+8.5s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0029]	9.0+8.3s
+[4000/8000]	[L2: 0.0029]	8.8+8.0s
+[4800/8000]	[L2: 0.0029]	4.9+3.4s
+[5600/8000]	[L2: 0.0029]	4.9+3.3s
+[6400/8000]	[L2: 0.0028]	7.9+7.0s
+[7200/8000]	[L2: 0.0028]	8.8+8.2s
+[8000/8000]	[L2: 0.0028]	8.9+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 383: Average PSNR: 30.475 dB  (Best: 30.486 @epoch 382)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.02s
+
+Saving...
+Total: 11.47s
+
+[Epoch 384]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0028]	8.8+8.3s
+[1600/8000]	[L2: 0.0030]	9.1+8.3s
+[2400/8000]	[L2: 0.0030]	9.0+8.2s
+[3200/8000]	[L2: 0.0030]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.2s
+[5600/8000]	[L2: 0.0029]	9.0+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 384: Average PSNR: 30.481 dB  (Best: 30.486 @epoch 382)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.22s
+
+Saving...
+Total: 10.67s
+
+[Epoch 385]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	9.0+8.3s
+[1600/8000]	[L2: 0.0031]	8.9+8.5s
+[2400/8000]	[L2: 0.0029]	9.0+8.4s
+[3200/8000]	[L2: 0.0030]	8.3+7.5s
+[4000/8000]	[L2: 0.0029]	4.9+3.3s
+[4800/8000]	[L2: 0.0029]	5.1+3.3s
+[5600/8000]	[L2: 0.0029]	8.7+8.1s
+[6400/8000]	[L2: 0.0029]	8.9+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	8.8+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 385: Average PSNR: 30.482 dB  (Best: 30.486 @epoch 382)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.05s
+
+Saving...
+Total: 10.61s
+
+[Epoch 386]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.8+8.4s
+[1600/8000]	[L2: 0.0030]	8.9+8.5s
+[2400/8000]	[L2: 0.0029]	9.1+8.3s
+[3200/8000]	[L2: 0.0029]	9.0+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.4s
+[4800/8000]	[L2: 0.0028]	9.0+8.3s
+[5600/8000]	[L2: 0.0028]	8.8+8.5s
+[6400/8000]	[L2: 0.0028]	8.8+8.5s
+[7200/8000]	[L2: 0.0028]	8.9+8.4s
+[8000/8000]	[L2: 0.0028]	8.8+8.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 386: Average PSNR: 30.470 dB  (Best: 30.486 @epoch 382)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.04s
+
+Saving...
+Total: 10.50s
+
+[Epoch 387]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	9.0+8.2s
+[1600/8000]	[L2: 0.0030]	9.0+8.3s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0029]	8.9+8.3s
+[4000/8000]	[L2: 0.0030]	8.9+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	8.9+8.3s
+[6400/8000]	[L2: 0.0029]	8.9+8.5s
+[7200/8000]	[L2: 0.0029]	8.9+8.3s
+[8000/8000]	[L2: 0.0029]	8.8+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 387: Average PSNR: 30.487 dB  (Best: 30.487 @epoch 387)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.39s
+
+Saving...
+Total: 10.96s
+
+[Epoch 388]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0027]	8.9+8.4s
+[1600/8000]	[L2: 0.0028]	8.9+8.4s
+[2400/8000]	[L2: 0.0028]	9.0+8.4s
+[3200/8000]	[L2: 0.0028]	8.9+8.3s
+[4000/8000]	[L2: 0.0028]	9.0+8.3s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	8.9+8.3s
+[6400/8000]	[L2: 0.0028]	9.1+8.5s
+[7200/8000]	[L2: 0.0028]	9.0+8.3s
+[8000/8000]	[L2: 0.0028]	9.0+8.2s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 388: Average PSNR: 30.487 dB  (Best: 30.487 @epoch 387)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.46s
+
+Saving...
+Total: 10.95s
+
+[Epoch 389]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0026]	8.8+8.3s
+[1600/8000]	[L2: 0.0028]	9.1+8.3s
+[2400/8000]	[L2: 0.0028]	9.1+8.3s
+[3200/8000]	[L2: 0.0029]	6.3+4.9s
+[4000/8000]	[L2: 0.0029]	4.9+3.3s
+[4800/8000]	[L2: 0.0029]	6.8+5.5s
+[5600/8000]	[L2: 0.0029]	8.9+8.3s
+[6400/8000]	[L2: 0.0029]	8.9+8.2s
+[7200/8000]	[L2: 0.0029]	8.9+8.3s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 389: Average PSNR: 30.486 dB  (Best: 30.487 @epoch 387)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.85s
+
+Saving...
+Total: 10.60s
+
+[Epoch 390]	Learning rate: 6.66e-6
+[800/8000]	[L2: 0.0030]	8.9+8.2s
+[1600/8000]	[L2: 0.0029]	8.8+8.3s
+[2400/8000]	[L2: 0.0028]	9.0+8.4s
+[3200/8000]	[L2: 0.0028]	9.0+8.3s
+[4000/8000]	[L2: 0.0028]	8.9+8.3s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	9.0+8.3s
+[6400/8000]	[L2: 0.0028]	9.0+8.3s
+[7200/8000]	[L2: 0.0028]	9.0+8.3s
+[8000/8000]	[L2: 0.0028]	9.1+8.2s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 390: Average PSNR: 30.484 dB  (Best: 30.487 @epoch 387)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.01s
+
+Saving...
+Total: 10.88s
+
+[Epoch 391]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	9.1+8.2s
+[1600/8000]	[L2: 0.0028]	8.9+8.4s
+[2400/8000]	[L2: 0.0029]	8.9+8.3s
+[3200/8000]	[L2: 0.0029]	8.9+8.3s
+[4000/8000]	[L2: 0.0029]	9.0+8.3s
+[4800/8000]	[L2: 0.0029]	8.8+8.3s
+[5600/8000]	[L2: 0.0029]	8.8+8.4s
+[6400/8000]	[L2: 0.0029]	9.0+8.4s
+[7200/8000]	[L2: 0.0029]	9.0+8.3s
+[8000/8000]	[L2: 0.0029]	8.9+8.1s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 391: Average PSNR: 30.492 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.60s
+
+Saving...
+Total: 10.12s
+
+[Epoch 392]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	9.0+8.4s
+[1600/8000]	[L2: 0.0029]	9.0+8.4s
+[2400/8000]	[L2: 0.0029]	9.1+8.3s
+[3200/8000]	[L2: 0.0028]	8.8+8.3s
+[4000/8000]	[L2: 0.0029]	9.0+8.3s
+[4800/8000]	[L2: 0.0029]	9.1+8.3s
+[5600/8000]	[L2: 0.0029]	9.0+8.3s
+[6400/8000]	[L2: 0.0029]	9.1+8.4s
+[7200/8000]	[L2: 0.0029]	8.9+8.4s
+[8000/8000]	[L2: 0.0029]	8.9+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 392: Average PSNR: 30.487 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.32s
+
+Saving...
+Total: 10.03s
+
+[Epoch 393]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	9.1+8.1s
+[1600/8000]	[L2: 0.0028]	8.9+8.4s
+[2400/8000]	[L2: 0.0029]	9.0+8.5s
+[3200/8000]	[L2: 0.0029]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.4s
+[4800/8000]	[L2: 0.0029]	9.0+8.4s
+[5600/8000]	[L2: 0.0029]	8.7+8.0s
+[6400/8000]	[L2: 0.0029]	4.9+3.3s
+[7200/8000]	[L2: 0.0029]	5.0+3.3s
+[8000/8000]	[L2: 0.0029]	8.3+7.6s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 393: Average PSNR: 30.489 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 4.00s
+
+Saving...
+Total: 10.83s
+
+[Epoch 394]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	9.0+8.2s
+[1600/8000]	[L2: 0.0029]	9.0+8.3s
+[2400/8000]	[L2: 0.0028]	9.0+8.3s
+[3200/8000]	[L2: 0.0028]	8.9+8.3s
+[4000/8000]	[L2: 0.0028]	9.0+8.5s
+[4800/8000]	[L2: 0.0028]	9.0+8.3s
+[5600/8000]	[L2: 0.0028]	8.9+8.4s
+[6400/8000]	[L2: 0.0028]	9.0+8.4s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 394: Average PSNR: 30.489 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.34s
+
+Saving...
+Total: 10.92s
+
+[Epoch 395]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	8.8+8.3s
+[1600/8000]	[L2: 0.0029]	8.9+8.4s
+[2400/8000]	[L2: 0.0029]	8.9+8.4s
+[3200/8000]	[L2: 0.0029]	8.8+8.4s
+[4000/8000]	[L2: 0.0029]	9.1+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.4s
+[5600/8000]	[L2: 0.0029]	8.8+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.4s
+[7200/8000]	[L2: 0.0029]	9.0+8.2s
+[8000/8000]	[L2: 0.0030]	9.0+8.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 395: Average PSNR: 30.490 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.35s
+
+Saving...
+Total: 10.86s
+
+[Epoch 396]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0028]	9.0+8.3s
+[1600/8000]	[L2: 0.0027]	9.1+8.3s
+[2400/8000]	[L2: 0.0029]	8.8+8.5s
+[3200/8000]	[L2: 0.0030]	9.0+8.6s
+[4000/8000]	[L2: 0.0029]	9.0+8.3s
+[4800/8000]	[L2: 0.0029]	9.1+8.3s
+[5600/8000]	[L2: 0.0029]	7.7+7.0s
+[6400/8000]	[L2: 0.0030]	4.9+3.3s
+[7200/8000]	[L2: 0.0029]	5.3+3.5s
+[8000/8000]	[L2: 0.0029]	8.9+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 396: Average PSNR: 30.488 dB  (Best: 30.492 @epoch 391)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.88s
+
+Saving...
+Total: 11.39s
+
+[Epoch 397]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	8.9+8.3s
+[1600/8000]	[L2: 0.0030]	8.8+8.5s
+[2400/8000]	[L2: 0.0029]	8.9+8.4s
+[3200/8000]	[L2: 0.0029]	9.0+8.4s
+[4000/8000]	[L2: 0.0028]	9.0+8.4s
+[4800/8000]	[L2: 0.0029]	8.9+8.3s
+[5600/8000]	[L2: 0.0028]	9.0+8.3s
+[6400/8000]	[L2: 0.0029]	9.0+8.3s
+[7200/8000]	[L2: 0.0028]	9.0+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 397: Average PSNR: 30.494 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.98s
+
+Saving...
+Total: 10.51s
+
+[Epoch 398]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	9.0+8.4s
+[1600/8000]	[L2: 0.0030]	8.9+8.3s
+[2400/8000]	[L2: 0.0030]	9.0+8.4s
+[3200/8000]	[L2: 0.0030]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	5.9+4.6s
+[4800/8000]	[L2: 0.0029]	5.0+3.4s
+[5600/8000]	[L2: 0.0029]	6.9+5.7s
+[6400/8000]	[L2: 0.0028]	8.8+8.3s
+[7200/8000]	[L2: 0.0028]	8.8+8.3s
+[8000/8000]	[L2: 0.0028]	8.9+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 398: Average PSNR: 30.485 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.45s
+
+Saving...
+Total: 10.86s
+
+[Epoch 399]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	8.9+8.3s
+[1600/8000]	[L2: 0.0029]	9.0+8.4s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0029]	8.9+8.3s
+[4000/8000]	[L2: 0.0028]	9.0+8.4s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	8.9+8.4s
+[6400/8000]	[L2: 0.0028]	9.0+8.3s
+[7200/8000]	[L2: 0.0029]	9.0+8.4s
+[8000/8000]	[L2: 0.0028]	9.0+8.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 399: Average PSNR: 30.489 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.59s
+
+Saving...
+Total: 11.08s
+
+[Epoch 400]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	8.9+8.4s
+[1600/8000]	[L2: 0.0030]	9.0+8.3s
+[2400/8000]	[L2: 0.0029]	9.0+8.3s
+[3200/8000]	[L2: 0.0029]	8.9+8.4s
+[4000/8000]	[L2: 0.0029]	8.9+8.3s
+[4800/8000]	[L2: 0.0029]	9.0+8.4s
+[5600/8000]	[L2: 0.0029]	8.9+8.3s
+[6400/8000]	[L2: 0.0029]	5.5+3.9s
+[7200/8000]	[L2: 0.0029]	5.0+3.4s
+[8000/8000]	[L2: 0.0029]	7.6+6.6s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 400: Average PSNR: 30.493 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.32s
+
+Saving...
+Total: 10.79s
+
+[Epoch 401]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0028]	9.0+8.3s
+[1600/8000]	[L2: 0.0029]	8.8+8.4s
+[2400/8000]	[L2: 0.0029]	8.9+8.4s
+[3200/8000]	[L2: 0.0029]	9.0+8.4s
+[4000/8000]	[L2: 0.0029]	9.0+8.3s
+[4800/8000]	[L2: 0.0029]	9.1+8.4s
+[5600/8000]	[L2: 0.0029]	9.1+8.4s
+[6400/8000]	[L2: 0.0029]	8.9+8.4s
+[7200/8000]	[L2: 0.0029]	8.9+8.4s
+[8000/8000]	[L2: 0.0029]	9.0+8.3s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 401: Average PSNR: 30.493 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.14s
+
+Saving...
+Total: 10.97s
+
+[Epoch 402]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0027]	9.0+8.3s
+[1600/8000]	[L2: 0.0028]	8.9+8.4s
+[2400/8000]	[L2: 0.0028]	8.9+8.5s
+[3200/8000]	[L2: 0.0028]	9.0+8.3s
+[4000/8000]	[L2: 0.0028]	8.9+8.5s
+[4800/8000]	[L2: 0.0028]	8.9+8.4s
+[5600/8000]	[L2: 0.0028]	6.2+4.9s
+[6400/8000]	[L2: 0.0029]	5.0+3.3s
+[7200/8000]	[L2: 0.0029]	6.3+4.9s
+[8000/8000]	[L2: 0.0029]	6.8+6.0s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 402: Average PSNR: 30.491 dB  (Best: 30.494 @epoch 397)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.78s
+
+Saving...
+Total: 10.17s
+
+[Epoch 403]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0025]	7.3+6.6s
+[1600/8000]	[L2: 0.0028]	7.3+6.8s
+[2400/8000]	[L2: 0.0029]	7.3+6.7s
+[3200/8000]	[L2: 0.0029]	7.3+6.8s
+[4000/8000]	[L2: 0.0029]	7.3+6.8s
+[4800/8000]	[L2: 0.0028]	7.4+6.6s
+[5600/8000]	[L2: 0.0028]	7.4+6.7s
+[6400/8000]	[L2: 0.0028]	7.2+6.6s
+[7200/8000]	[L2: 0.0028]	7.3+6.5s
+[8000/8000]	[L2: 0.0029]	7.2+6.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 403: Average PSNR: 30.496 dB  (Best: 30.496 @epoch 403)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.69s
+
+Saving...
+Total: 9.55s
+
+[Epoch 404]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	7.2+6.5s
+[1600/8000]	[L2: 0.0030]	7.3+6.6s
+[2400/8000]	[L2: 0.0029]	7.4+6.7s
+[3200/8000]	[L2: 0.0029]	7.3+6.8s
+[4000/8000]	[L2: 0.0029]	7.3+6.7s
+[4800/8000]	[L2: 0.0029]	7.4+6.7s
+[5600/8000]	[L2: 0.0029]	7.3+6.7s
+[6400/8000]	[L2: 0.0029]	7.3+6.7s
+[7200/8000]	[L2: 0.0029]	7.1+6.3s
+[8000/8000]	[L2: 0.0029]	7.5+7.0s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 404: Average PSNR: 30.495 dB  (Best: 30.496 @epoch 403)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 4.04s
+
+Saving...
+Total: 10.83s
+
+[Epoch 405]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	7.5+7.0s
+[1600/8000]	[L2: 0.0029]	7.4+7.2s
+[2400/8000]	[L2: 0.0029]	7.3+6.6s
+[3200/8000]	[L2: 0.0028]	7.2+6.5s
+[4000/8000]	[L2: 0.0028]	7.1+6.5s
+[4800/8000]	[L2: 0.0029]	7.2+6.5s
+[5600/8000]	[L2: 0.0029]	7.2+6.5s
+[6400/8000]	[L2: 0.0029]	7.1+6.4s
+[7200/8000]	[L2: 0.0029]	7.1+6.5s
+[8000/8000]	[L2: 0.0029]	7.2+6.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 405: Average PSNR: 30.494 dB  (Best: 30.496 @epoch 403)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.05s
+
+Saving...
+Total: 9.92s
+
+[Epoch 406]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0028]	7.2+6.4s
+[1600/8000]	[L2: 0.0028]	7.2+6.6s
+[2400/8000]	[L2: 0.0029]	7.1+6.5s
+[3200/8000]	[L2: 0.0029]	7.1+6.5s
+[4000/8000]	[L2: 0.0029]	7.1+6.5s
+[4800/8000]	[L2: 0.0029]	7.2+6.5s
+[5600/8000]	[L2: 0.0029]	7.1+6.5s
+[6400/8000]	[L2: 0.0028]	7.1+6.5s
+[7200/8000]	[L2: 0.0029]	7.2+6.6s
+[8000/8000]	[L2: 0.0028]	7.2+6.4s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 406: Average PSNR: 30.497 dB  (Best: 30.497 @epoch 406)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.01s
+
+Saving...
+Total: 9.87s
+
+[Epoch 407]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	7.1+6.6s
+[1600/8000]	[L2: 0.0029]	7.1+6.4s
+[2400/8000]	[L2: 0.0029]	7.2+6.5s
+[3200/8000]	[L2: 0.0029]	7.2+6.5s
+[4000/8000]	[L2: 0.0029]	7.1+6.5s
+[4800/8000]	[L2: 0.0029]	7.1+6.4s
+[5600/8000]	[L2: 0.0029]	7.2+6.5s
+[6400/8000]	[L2: 0.0029]	7.1+6.5s
+[7200/8000]	[L2: 0.0029]	7.1+6.5s
+[8000/8000]	[L2: 0.0029]	7.1+6.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 407: Average PSNR: 30.497 dB  (Best: 30.497 @epoch 407)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.61s
+
+Saving...
+Total: 9.49s
+
+[Epoch 408]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	7.2+6.5s
+[1600/8000]	[L2: 0.0029]	7.2+6.5s
+[2400/8000]	[L2: 0.0029]	7.1+6.5s
+[3200/8000]	[L2: 0.0029]	7.1+6.4s
+[4000/8000]	[L2: 0.0029]	7.1+6.5s
+[4800/8000]	[L2: 0.0028]	7.2+6.5s
+[5600/8000]	[L2: 0.0029]	7.2+6.5s
+[6400/8000]	[L2: 0.0028]	7.1+6.6s
+[7200/8000]	[L2: 0.0028]	7.2+6.5s
+[8000/8000]	[L2: 0.0028]	7.2+6.6s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 408: Average PSNR: 30.493 dB  (Best: 30.497 @epoch 407)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.50s
+
+Saving...
+Total: 9.89s
+
+[Epoch 409]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0029]	7.2+6.5s
+[1600/8000]	[L2: 0.0029]	7.2+6.5s
+[2400/8000]	[L2: 0.0030]	7.2+6.6s
+[3200/8000]	[L2: 0.0030]	7.1+6.5s
+[4000/8000]	[L2: 0.0030]	7.2+6.4s
+[4800/8000]	[L2: 0.0029]	7.2+6.4s
+[5600/8000]	[L2: 0.0029]	7.2+6.5s
+[6400/8000]	[L2: 0.0029]	7.2+6.5s
+[7200/8000]	[L2: 0.0029]	7.1+6.6s
+[8000/8000]	[L2: 0.0029]	7.2+6.5s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 409: Average PSNR: 30.496 dB  (Best: 30.497 @epoch 407)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 2.80s
+
+Saving...
+Total: 10.20s
+
+[Epoch 410]	Learning rate: 3.33e-6
+[800/8000]	[L2: 0.0030]	7.1+6.5s
+[1600/8000]	[L2: 0.0029]	7.1+6.6s
+[2400/8000]	[L2: 0.0029]	7.1+6.6s
+[3200/8000]	[L2: 0.0028]	7.2+6.4s
+[4000/8000]	[L2: 0.0029]	7.1+6.5s
+[4800/8000]	[L2: 0.0029]	7.2+6.5s
+[5600/8000]	[L2: 0.0028]	7.2+6.5s
+[6400/8000]	[L2: 0.0028]	7.1+6.6s
+[7200/8000]	[L2: 0.0028]	7.2+6.5s
+[8000/8000]	[L2: 0.0028]	7.2+6.6s
+Average Loss: 0.0030
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\DAT_best_deepseek-CNNx4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 410: Average PSNR: 30.497 dB  (Best: 30.497 @epoch 407)
+[DIV2K x4]	Average FLOPs per image: 45.582 G
+Forward: 3.49s
+
+Saving...
+Total: 9.91s
+
