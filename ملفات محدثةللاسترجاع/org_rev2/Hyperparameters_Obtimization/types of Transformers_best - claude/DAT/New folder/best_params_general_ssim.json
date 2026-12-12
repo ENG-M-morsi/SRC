@@ -1,0 +1,20 @@
+{
+    "best_trial_number": 31,
+    "best_ssim": 0.8788144583534295,
+    "psnr_at_best_ssim_db": 32.10577016622544,
+    "best_params": {
+        "n_feats": 120,
+        "num_heads": 8,
+        "num_blocks": 3,
+        "window_size": 12,
+        "patch_size": 192,
+        "optimizer": "AdamW",
+        "scheduler": "cosine",
+        "loss": "L2",
+        "lr": 0.00048544182150782366,
+        "weight_decay": 2.5264927312558656e-06
+    },
+    "amp_used": true,
+    "amp_dtype": "torch.float16",
+    "epochs_per_trial": 40
+}

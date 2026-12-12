@@ -1,0 +1,19 @@
+{
+    "best_trial_number": 9,
+    "best_psnr_db": 31.82425887516998,
+    "best_params": {
+        "n_feats": 80,
+        "num_heads": 4,
+        "num_blocks": 3,
+        "window_size": 12,
+        "patch_size": 192,
+        "optimizer": "AdamW",
+        "scheduler": "fixed",
+        "loss": "Huber",
+        "lr": 0.0004336720537130751,
+        "weight_decay": 0.00036226665947286665
+    },
+    "amp_used": true,
+    "amp_dtype": "torch.float16",
+    "epochs_per_trial": 30
+}

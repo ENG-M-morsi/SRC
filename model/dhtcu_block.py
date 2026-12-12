@@ -243,85 +243,67 @@ class TESA(nn.Module):
         # HTESA = FESA(FESA(FESA(Hi/p)))
         return self.esa3(self.esa2(self.esa1(x)))
 
-# -------------------------------------------------------------------
-# TCN — Transformer CNN Block (يستخدم HAT + CNN قابلة للتحكم)
-# -------------------------------------------------------------------
+
 class TCN(nn.Module):
-    """Transformer CNN Block — Eq.3 مع CNN stages & activation قابلين للتعديل"""
-
-    def __init__(self, in_channels, num_heads=4, window_size=12, num_blocks=4,
-                 num_cnn_stages=4, act_fn='relu'):
+    """Transformer CNN Block — Eq.3"""
+    def __init__(self, in_channels):
         super(TCN, self).__init__()
-
-        # HAT (Transformer) — يقبل num_heads, window_size, num_blocks
-        self.hat = HAT(dim=in_channels, num_blocks=num_blocks,
-                       window_size=window_size, num_heads=num_heads)
-
-        # ✅ بناء CNN Stages مع activation قابل للتغيير
-        def get_act(name):
-            name = name.lower()
-            if name == 'relu':
-                return nn.ReLU(inplace=True)
-            elif name == 'lrelu':
-                return nn.LeakyReLU(0.05, inplace=True)
-            elif name == 'prelu':
-                return nn.PReLU()
-            elif name == 'gelu':
-                return nn.GELU()
-            elif name == 'silu':
-                return nn.SiLU(inplace=True)
-            elif name == 'tanh':
-                return nn.Tanh()
-            elif name == 'mish':
-                return nn.Mish(inplace=True)
-            else:
-                raise ValueError(f"Unknown activation function: {name}")
-
-        if num_cnn_stages > 0:
-            layers = []
-            for _ in range(num_cnn_stages):
-                layers.append(nn.Conv2d(in_channels, in_channels, 3, padding=1))
-                layers.append(get_act(act_fn))
-            # بدون activation أخيرة (نفس المنطق الأصلي)
-            self.cnn = nn.Sequential(*layers[:-1])
-        else:
-            self.cnn = nn.Identity()
+        #self.conv3 = conv_layer(in_channels, in_channels, kernel_size=3)
+        #self.swinT = SwinT.SwinT(n_feats=in_channels)
+        self.hat = HAT(dim=in_channels, num_blocks=4, window_size=12, num_heads=4)
 
     def forward(self, x, H, W):
-        # ✅ إصلاح: كان self.dat(x) — غير موجود! أصبح self.hat + self.cnn
-        x_hat = self.hat(x, H, W)          # (B, C, H, W)
-        return x + self.cnn(x_hat)         # residual
+        # الـ x هنا هو خرج TESA (بأبعاد B, C, H, W)
+        x_hat = self.hat(x, H, W)       # (B, C, H, W)
+        return x_hat
+        #return self.conv3(x_hat)
 
 
-# -------------------------------------------------------------------
-# P_HTCB — Parallel Hybrid Transformer CNN Block
-# -------------------------------------------------------------------
 class P_HTCB(nn.Module):
-    def __init__(self, in_channels, num_heads=4, window_size=12, num_blocks=4,
-                 num_cnn_stages=4, act_fn='relu'):
+    """
+    Parallel Hybrid Transformer CNN Block — طبقاً للورقة
+    
+    Eq.2: HTESA  = FTESA(HI)
+    Eq.3: HTCN   = FSTL(FConv3(HTESA))     ← TCN1 و TCN2 بالتوازي
+    Eq.4: HCat   = cat([HTCN1, HTCN2])     ← concatenation
+    Eq.5: HConv  = FConv1(HCat)            ← self.c: Conv1x1(nf*2→nf)
+    Eq.6: HPHTCB = FTESA(HConv)            ← TESA أخيرة
+    """
+    def __init__(self, in_channels):
         super(P_HTCB, self).__init__()
+        
+        # TESA — Eq.2
+        self.tesa_in  = TESA(in_channels)
+        
+        # TCN1 و TCN2 — Eq.3 (parallel)
+        self.tcn1 = TCN(in_channels)
+        #self.tcn2 = TCN(in_channels)
 
-        self.tesa_in = TESA(in_channels)
-
-        # ✅ تمرير المعاملات الجديدة إلى TCN
-        self.tcn1 = TCN(
-            in_channels,
-            num_heads=num_heads,
-            window_size=window_size,
-            num_blocks=num_blocks,
-            num_cnn_stages=num_cnn_stages,
-            act_fn=act_fn,
-        )
-
+        # Conv1x1 بعد Addition — Eq.4+5
+        # [تصحيح #5+6]: الورقة Eq.4 تقول HTCN1 + HTCN2 (Addition وليس cat)
+        # لذلك Conv1x1 يكون (nf→nf) وليس (nf*2→nf)
         self.c = conv_block(in_channels, in_channels,
-                            kernel_size=1, act_type='lrelu')
-
+                           kernel_size=1, act_type='lrelu')
+        
+        # TESA النهائية — Eq.6
         self.tesa_out = TESA(in_channels)
 
     def forward(self, x):
         B, C, H, W = x.shape
+        # Eq.2
         h_tesa = self.tesa_in(x)
-        h_tcn1 = self.tcn1(h_tesa, H, W)
-        h_conv = self.c(h_tcn1)
+        # Eq.3 — TCN1 و TCN2 بالتوازي على نفس الدخل
+        h_tcn1 = self.tcn1(h_tesa, H, W)   # ✅ تم تمرير H, W
+        #h_tcn2 = self.tcn2(h_tesa, H, W)   # ✅ تم تمرير H, W
+        # Eq.4+5 — Addition ثم Conv1x1
+        #h_add  = h_tcn1 + h_tcn2
+        h_add  = h_tcn1
+        h_conv = self.c(h_add)
+        # Eq.6 — TESA أخيرة
         out = self.tesa_out(h_conv)
         return out + x
+    
+def pixelshuffle_block(in_channels, out_channels, upscale_factor=2, kernel_size=3, stride=1):
+    conv = conv_layer(in_channels, out_channels * (upscale_factor ** 2), kernel_size, stride)
+    pixel_shuffle = nn.PixelShuffle(upscale_factor)
+    return sequential(conv, pixel_shuffle)

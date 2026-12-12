@@ -1,11 +1,11 @@
 # ===================================================================
 # hyperopt_general_ssim.py
-# بحث شامل (DAT) — الهدف: أعلى SSIM
+# بحث شامل (HAT) — الهدف: أعلى SSIM
 # SSIM هنا يُحسب بنفس طريقة المشروع الأصلي (Trainer في وضع test_only):
 #   utility.quantize  ثم  utility.calc_ssim
 #   (الصورة كاملة | قناة Y | border = ceil(scale) | نافذة Gaussian 11×11, σ=1.5)
 # ويُسجَّل PSNR (بنفس طريقة Trainer) كمعلومة مرافقة لكل trial.
-# متوافق مع: dhtcun.py / dhtcu_block.py / custom_attention_blocks.py (نسخة DAT العامة)
+# متوافق مع: dhtcun.py / dhtcu_block.py / custom_attention_blocks.py (نسخة HAT العامة)
 # ===================================================================
 import optuna
 import torch
@@ -26,6 +26,8 @@ import utility
 import data
 from option import args as base_args
 from model.dhtcun import HUTCN
+from model import dhtcu_block as B
+from model.custom_attention_blocks import HAT
 
 # ═══════════════════════════════════════════════════════════════════
 # 🎯 إعدادات البحث
@@ -46,9 +48,9 @@ MAX_ITERS_PER_EPOCH = None    # None = epoch كامل كما في الأصل. م
 DATA_DIR = r'D:\Mohamed Morsi\DATA'
 
 # ⚠️ دراسة وقاعدة بيانات جديدتان: الهدف (SSIM) يختلف عن أي دراسة سابقة (PSNR)
-STUDY_NAME = "hutcn_general_ssim"
+STUDY_NAME = "hutcn_hat_general_ssim"
 STORAGE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                            "optuna_study_general_ssim.db")
+                            "optuna_study_hat_general_ssim.db")
 STORAGE_URL = f"sqlite:///{STORAGE_PATH}"
 
 
@@ -141,9 +143,9 @@ def objective(trial):
         raise optuna.TrialPruned()
 
     num_blocks = trial.suggest_int('num_blocks', 2, 4, step=1)
-    window_size = trial.suggest_categorical('window_size', [4, 8, 12])
+    window_size = trial.suggest_categorical('window_size', [8, 12, 16])
 
-    patch_size = trial.suggest_categorical('patch_size', [128, 160, 192, 224])
+    patch_size = trial.suggest_categorical('patch_size', [128, 160, 192, 224, 256])
     if window_size > patch_size:
         raise optuna.TrialPruned()
 
@@ -157,13 +159,17 @@ def objective(trial):
     set_seed(SEED)   # نفس التهيئة وترتيب البيانات لكل trial => مقارنة أعدل
 
     # ---------- بناء النموذج ----------
-    model = HUTCN(
-        in_nc=3, nf=nf, num_modules=1, out_nc=3,
-        upscale=SCALE,
-        num_heads=num_heads,
-        ws=window_size,
-        num_blocks=num_blocks,
-    )
+    # HUTCN في مشروع HAT لا يستقبل num_heads/window_size/num_blocks،
+    # لذا نعيد تعريف HAT داخل كل TCN (نفس أسلوب سكربت HAT الأصلي)
+    model = HUTCN(in_nc=3, nf=nf, num_modules=1, out_nc=3, upscale=SCALE)
+    for module in model.modules():
+        if isinstance(module, B.TCN):
+            module.hat = HAT(
+                dim=nf,
+                num_heads=num_heads,
+                window_size=window_size,
+                num_blocks=num_blocks,
+            )
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     model.to(device)
 
@@ -331,7 +337,7 @@ if __name__ == "__main__":
         print("=" * 70)
 
         base_dir = os.path.dirname(os.path.abspath(__file__))
-        output_json = os.path.join(base_dir, 'best_params_general_ssim.json')
+        output_json = os.path.join(base_dir, 'best_params_hat_general_ssim.json')
         with open(output_json, 'w', encoding='utf-8') as f:
             json.dump({
                 'best_trial_number': study.best_trial.number,
@@ -342,7 +348,7 @@ if __name__ == "__main__":
         print(f"\n✅ محفوظ في: {output_json}")
 
         try:
-            csv_path = os.path.join(base_dir, 'optuna_trials_general_ssim.csv')
+            csv_path = os.path.join(base_dir, 'optuna_trials_hat_general_ssim.csv')
             study.trials_dataframe().to_csv(csv_path, index=False,
                                             encoding='utf-8-sig')
             print(f"✅ CSV: {csv_path}")
