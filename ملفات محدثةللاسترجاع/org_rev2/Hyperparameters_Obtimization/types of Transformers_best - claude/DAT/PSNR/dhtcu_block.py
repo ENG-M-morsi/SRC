@@ -170,7 +170,7 @@ class P_HTCB(nn.Module):
     - TCN2 مفعّل (parallel كما في الورقة)
     - Addition بدل Cat (الورقة Eq.4: HTCN1 + HTCN2)
     """
-    def __init__(self, in_channels, num_heads=3, ws=8, num_blocks=1):
+    def __init__(self, in_channels, num_heads=4, ws=12, num_blocks=3):
         super(P_HTCB, self).__init__()
 
         self.tesa_in  = TESA(in_channels)

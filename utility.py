@@ -233,66 +233,55 @@ def calc_psnr(sr, hr, scale, rgb_range, dataset=None):
 
 
 def calc_ssim(img1, img2, scale=2, rgb_range=255, dataset=None):
+    """SSIM on the Y channel, MATLAB-compatible (same as BasicSR calculate_ssim
+    with test_y_channel=True, crop_border=scale)."""
     h_min = min(img1.shape[-2], img2.shape[-2])
     w_min = min(img1.shape[-1], img2.shape[-1])
-    img1  = img1[..., :h_min, :w_min]
-    img2  = img2[..., :h_min, :w_min]
+    img1 = img1[..., :h_min, :w_min]
+    img2 = img2[..., :h_min, :w_min]
 
     if dataset and dataset.dataset.benchmark:
         border = math.ceil(scale)
     else:
         border = math.ceil(scale) + 6
 
-    if rgb_range != 255:
-        img1 = img1 * 255.0 / rgb_range
-        img2 = img2 * 255.0 / rgb_range
+    img1 = img1.data.squeeze(0).float().cpu().numpy() * (255.0 / rgb_range)
+    img2 = img2.data.squeeze(0).float().cpu().numpy() * (255.0 / rgb_range)
+    img1 = np.clip(np.transpose(img1, (1, 2, 0)), 0, 255)
+    img2 = np.clip(np.transpose(img2, (1, 2, 0)), 0, 255)
 
-    img1 = img1.data.squeeze().float().clamp(0, 255).cpu().numpy()
-    img1 = np.transpose(img1, (1, 2, 0))
-    img2 = img2.data.squeeze().float().clamp(0, 255).cpu().numpy()
-    img2 = np.transpose(img2, (1, 2, 0))
+    coef = np.array([65.481, 128.553, 24.966]) / 255.0      # MATLAB rgb2ycbcr
+    img1_y = img1 @ coef + 16.0
+    img2_y = img2 @ coef + 16.0
 
-    img1_y = np.dot(img1, [65.738, 129.057, 25.064]) / 255.0 + 16.0
-    img2_y = np.dot(img2, [65.738, 129.057, 25.064]) / 255.0 + 16.0
-
-    if not img1_y.shape == img2_y.shape:
-        raise ValueError('Input images must have the same dimensions.')
-
-    h, w = img1_y.shape[:2]
     if border > 0:
-        img1_y = img1_y[border:h - border, border:w - border]
-        img2_y = img2_y[border:h - border, border:w - border]
-
+        img1_y = img1_y[border:-border, border:-border]
+        img2_y = img2_y[border:-border, border:-border]
     return ssim(img1_y, img2_y)
 
 
 def ssim(img1, img2):
+    """Standard SSIM (Wang et al. 2004): Gaussian 11x11, sigma=1.5,
+    K1=0.01, K2=0.03, L=255, statistics on the 'valid' region only."""
     C1 = (0.01 * 255) ** 2
     C2 = (0.03 * 255) ** 2
-
     img1 = img1.astype(np.float64)
     img2 = img2.astype(np.float64)
 
-    kernel_1d = windows.gaussian(11, std=1.5)
-    kernel    = np.outer(kernel_1d, kernel_1d)
-    kernel    = kernel / np.sum(kernel)
+    g = windows.gaussian(11, std=1.5)
+    kernel = np.outer(g, g)
+    kernel /= kernel.sum()
 
-    mu1 = convolve2d(img1, kernel, mode='same', boundary='symm')
-    mu2 = convolve2d(img2, kernel, mode='same', boundary='symm')
+    mu1 = convolve2d(img1, kernel, mode='valid')
+    mu2 = convolve2d(img2, kernel, mode='valid')
+    mu1_sq, mu2_sq, mu1_mu2 = mu1 * mu1, mu2 * mu2, mu1 * mu2
+    sigma1_sq = convolve2d(img1 * img1, kernel, mode='valid') - mu1_sq
+    sigma2_sq = convolve2d(img2 * img2, kernel, mode='valid') - mu2_sq
+    sigma12 = convolve2d(img1 * img2, kernel, mode='valid') - mu1_mu2
 
-    mu1_sq  = mu1 * mu1
-    mu2_sq  = mu2 * mu2
-    mu1_mu2 = mu1 * mu2
-
-    sigma1_sq = convolve2d(img1 * img1, kernel, mode='same', boundary='symm') - mu1_sq
-    sigma2_sq = convolve2d(img2 * img2, kernel, mode='same', boundary='symm') - mu2_sq
-    sigma12   = convolve2d(img1 * img2, kernel, mode='same', boundary='symm') - mu1_mu2
-
-    numerator   = (2 * mu1_mu2 + C1) * (2 * sigma12 + C2)
-    denominator = (mu1_sq + mu2_sq + C1) * (sigma1_sq + sigma2_sq + C2)
-    ssim_map    = numerator / (denominator + 1e-12)
-
-    return ssim_map.mean()
+    ssim_map = ((2 * mu1_mu2 + C1) * (2 * sigma12 + C2)) / \
+               ((mu1_sq + mu2_sq + C1) * (sigma1_sq + sigma2_sq + C2))
+    return float(ssim_map.mean())
 
 
 # ============================================================
