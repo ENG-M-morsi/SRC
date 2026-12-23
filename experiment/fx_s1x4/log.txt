@@ -1,0 +1,122 @@
+DHTCUN_FX(
+  (fea_conv): Conv2d(3, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (blocks): ModuleList(
+    (0-3): 4 x FXBlock(
+      (esa): ESA(
+        (conv1): Conv2d(60, 15, kernel_size=(1, 1), stride=(1, 1))
+        (conv2): Conv2d(15, 15, kernel_size=(3, 3), stride=(2, 2))
+        (conv3): Conv2d(15, 15, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        (conv4): Conv2d(15, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+      (norm1): LayerNorm2d(
+        (norm): LayerNorm((60,), eps=1e-05, elementwise_affine=True)
+      )
+      (attn): WindowAttn(
+        (qk): Conv2d(60, 120, kernel_size=(1, 1), stride=(1, 1))
+        (v): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+        (proj): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (local): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=60)
+      (fuse): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+      (norm2): LayerNorm2d(
+        (norm): LayerNorm((60,), eps=1e-05, elementwise_affine=True)
+      )
+      (ffn): ConvFFN(
+        (net): Sequential(
+          (0): Conv2d(60, 120, kernel_size=(1, 1), stride=(1, 1))
+          (1): Conv2d(120, 120, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=120)
+          (2): GELU(approximate='none')
+          (3): Conv2d(120, 60, kernel_size=(1, 1), stride=(1, 1))
+        )
+      )
+      (tail): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    )
+  )
+  (skip_convs): ModuleList(
+    (0-1): 2 x Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+  )
+  (post_esa): ESA(
+    (conv1): Conv2d(60, 15, kernel_size=(1, 1), stride=(1, 1))
+    (conv2): Conv2d(15, 15, kernel_size=(3, 3), stride=(2, 2))
+    (conv3): Conv2d(15, 15, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (conv4): Conv2d(15, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  )
+  (post_conv): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+  (recon1): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (recon2): Conv2d(60, 48, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (ps): PixelShuffle(upscale_factor=4)
+)
+Model(
+  (model): DHTCUN_FX(
+    (fea_conv): Conv2d(3, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (blocks): ModuleList(
+      (0-3): 4 x FXBlock(
+        (esa): ESA(
+          (conv1): Conv2d(60, 15, kernel_size=(1, 1), stride=(1, 1))
+          (conv2): Conv2d(15, 15, kernel_size=(3, 3), stride=(2, 2))
+          (conv3): Conv2d(15, 15, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+          (conv4): Conv2d(15, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (norm1): LayerNorm2d(
+          (norm): LayerNorm((60,), eps=1e-05, elementwise_affine=True)
+        )
+        (attn): WindowAttn(
+          (qk): Conv2d(60, 120, kernel_size=(1, 1), stride=(1, 1))
+          (v): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+          (proj): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (local): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=60)
+        (fuse): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+        (norm2): LayerNorm2d(
+          (norm): LayerNorm((60,), eps=1e-05, elementwise_affine=True)
+        )
+        (ffn): ConvFFN(
+          (net): Sequential(
+            (0): Conv2d(60, 120, kernel_size=(1, 1), stride=(1, 1))
+            (1): Conv2d(120, 120, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=120)
+            (2): GELU(approximate='none')
+            (3): Conv2d(120, 60, kernel_size=(1, 1), stride=(1, 1))
+          )
+        )
+        (tail): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+    )
+    (skip_convs): ModuleList(
+      (0-1): 2 x Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+    )
+    (post_esa): ESA(
+      (conv1): Conv2d(60, 15, kernel_size=(1, 1), stride=(1, 1))
+      (conv2): Conv2d(15, 15, kernel_size=(3, 3), stride=(2, 2))
+      (conv3): Conv2d(15, 15, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      (conv4): Conv2d(15, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    )
+    (post_conv): Conv2d(60, 60, kernel_size=(1, 1), stride=(1, 1))
+    (recon1): Conv2d(60, 60, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (recon2): Conv2d(60, 48, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (ps): PixelShuffle(upscale_factor=4)
+  )
+)
+421,759 total parameters.
+421,759 training parameters.
+[Epoch 1]	Learning rate: 4.00e-4
+[800/8000]	[Charbonnier: 0.0941]	4.3+3.2s
+[1600/8000]	[Charbonnier: 0.0721]	3.6+3.0s
+[2400/8000]	[Charbonnier: 0.0623]	3.6+3.0s
+[3200/8000]	[Charbonnier: 0.0559]	3.6+3.0s
+[4000/8000]	[Charbonnier: 0.0527]	3.7+3.0s
+[4800/8000]	[Charbonnier: 0.0501]	3.6+3.0s
+[5600/8000]	[Charbonnier: 0.0481]	3.6+3.0s
+[6400/8000]	[Charbonnier: 0.0466]	3.8+3.1s
+[7200/8000]	[Charbonnier: 0.0451]	3.7+3.0s
+[8000/8000]	[Charbonnier: 0.0439]	3.6+3.0s
+Average Loss: 0.0439
+
+Evaluation:
+Excel saved: D:\Mohamed Morsi\src\experiment\fx_s1x4\results-DIV2K\DIV2K.xlsx
+[DIV2K x4]	Epoch 1: Average PSNR: 29.146 dB  (Best: 29.146 @epoch 1)
+[DIV2K x4]	Average FLOPs per image: 86.582 G
+Forward: 5.09s
+
+Saving...
+Total: 8.32s
+
