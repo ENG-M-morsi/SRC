@@ -105,6 +105,8 @@ class Loss(nn.modules.loss._Loss):
                 # Edge-Aware Loss — يُعاقب على فقدان الحواف
                 # الاستخدام: --loss "1*L1+0.02*EDGE"
                 loss_function = EdgeLoss(rgb_range=args.rgb_range)
+            elif loss_type in ('FFT', 'KD'):
+                loss_function = getattr(import_module('loss.fx_losses'), loss_type)(args)
             elif loss_type.find('VGG') >= 0:
                 module = import_module('loss.vgg')
                 loss_function = getattr(module, 'VGG')(
