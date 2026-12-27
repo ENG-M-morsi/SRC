@@ -26,3 +26,5 @@ experiment/**/model/
 
 # تجاهل مجلد results-DIV2K بالكامل داخل أي مجلد فرعي تحت experiment
 experiment/**/results-DIV2K/
+
+sr_env/
