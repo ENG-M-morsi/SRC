@@ -1,6 +1,5 @@
 numpy
 pandas
-opencv-python==4.13.0.92
 opencv-contrib-python==4.13.0.92
 matplotlib
 scikit-image
